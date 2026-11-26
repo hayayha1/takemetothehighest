@@ -2,6 +2,10 @@
 
 黑色主题个人作品集，基于 moely.link 的瀑布流画廊外壳改造。静态 HTML / CSS / JavaScript，无需在线数据库或 API。
 
+网站：https://hayayha1.github.io/takemetothehighest/
+
+仓库：https://github.com/hayayha1/takemetothehighest
+
 ## 本地预览
 
 运行 `npm start`，访问 http://localhost:4173 。
