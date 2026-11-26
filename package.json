@@ -1,0 +1,7 @@
+{
+  "name": "takemetothehighest-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "scripts": { "start": "node server.mjs", "import": "python scripts/import-artworks.py" }
+}

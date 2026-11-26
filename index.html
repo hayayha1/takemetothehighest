@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0c0c0c">
+  <title>takemetothehighest — 个人作品集</title>
+  <meta name="description" content="takemetothehighest 的个人作品集。探索光影、人物与想象之间的视觉世界。">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/moely-base.css"><link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><a class="brand" href="./" aria-label="takemetothehighest 首页"><span class="brand-mark">↗</span>takemetothehighest<span class="brand-dot">®</span></a>
+    <nav aria-label="主导航"><a class="nav-active" href="#works">作品 <span>Works</span></a><button id="random">随便看看 <span>Explore ↗</span></button><button id="about-open">关于 <span>About</span></button></nav>
+    <span class="header-note"><i></i> A PERSONAL VISUAL ARCHIVE</span>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="intro-title"><div class="eyebrow"><span>INDEPENDENT CREATOR / AIGC ART</span><span>持续探索，持续创作 ↗</span></div>
+      <h1 id="intro-title">Beyond the <span>ordinary.</span><sup>✳</sup></h1>
+      <div class="intro-bottom"><p>在光影与想象之间，构建我的视觉世界。<br><span>A collection of worlds, imagined and made.</span></p><a href="#works" class="archive-link">探索作品集 <span>↓</span></a></div>
+    </section>
+    <section id="works" aria-label="作品画廊">
+      <div class="collection-heading"><h2>精选作品 <span>Selected works</span><small id="total-count"></small></h2><span class="collection-note">每一帧，都是想象的切片</span></div>
+      <div class="toolbar"><div class="filters" id="filters" role="group" aria-label="作品系列"></div>
+        <div class="view-tools"><label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="搜索作品" aria-label="搜索作品"></label><div class="size-control"><span>展示大小</span><span aria-hidden="true">−</span><input id="size" aria-label="作品展示大小" type="range" min="240" max="750" step="10" value="390"><span aria-hidden="true">＋</span></div></div>
+      </div>
+      <div class="gallery-status"><span id="result-count" aria-live="polite"></span><span>点击作品，进入沉浸预览 ↗</span></div>
+      <div id="gallery" class="portfolio portfolio-masonry" aria-label="作品列表"></div>
+      <p id="empty" hidden>没有找到作品，试试其他关键词或系列。</p>
+      <div class="archive-end"><span>✳</span><p>想象没有边界。<small>STAY CURIOUS. KEEP CREATING.</small></p><a href="#">回到顶部 ↑</a></div>
+    </section>
+  </main>
+  <footer><span>© <span id="year"></span> takemetothehighest</span><span>IMAGINATION, IN EVERY FRAME.</span><a href="https://github.com/moelylink/moely.link" target="_blank" rel="noopener">基于 moely.link · GPL-3.0 ↗</a></footer>
+  <dialog id="viewer" aria-label="作品预览">
+    <div class="viewer-header"><div><strong id="viewer-title"></strong><span id="viewer-meta"></span></div><button id="close" aria-label="关闭预览">✕</button></div>
+    <div class="image-stage" id="stage"><img id="full-image" alt="" draggable="false"></div>
+    <div class="viewer-controls"><button id="previous" aria-label="上一张">←</button><span id="viewer-index"></span><button id="next" aria-label="下一张">→</button><span class="divider"></span><button id="zoom-out" aria-label="缩小">−</button><output id="zoom-value">100%</output><button id="zoom-in" aria-label="放大">＋</button><button id="fit">适应屏幕</button><button id="actual">原尺寸</button><button id="fullscreen">全屏</button><a id="download" download>下载原图 ↗</a></div>
+    <p class="viewer-hint">滚轮缩放 · 放大后拖动 · ← → 切换 · Esc 关闭</p>
+  </dialog>
+  <dialog id="about" aria-labelledby="about-title"><button id="about-close" aria-label="关闭关于">✕</button><span class="eyebrow">ABOUT THE CREATOR</span><h2 id="about-title">takemetothehighest<span>↗</span></h2><p>在光影与想象之间，构建我的视觉世界。</p><p>这里收录了我的 AIGC 视觉创作：人物、光影、水墨，以及不断生长的想象。欢迎随意浏览，放大细节，发现每一帧里的故事。</p><small>PERSONAL PORTFOLIO / VISUAL EXPLORATIONS</small></dialog>
+</body></html>
